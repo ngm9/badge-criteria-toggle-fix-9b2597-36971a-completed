@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skill Badge Detail — Utkrusht</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <span class="logo">Utkrusht</span>
+      <span class="tagline">Proof-of-Skills Marketplace</span>
+    </header>
+
+    <main class="page-wrapper">
+      <div class="badge-card">
+        <div class="badge-icon">🏅</div>
+        <h1 class="badge-title">Frontend Fundamentals</h1>
+        <p class="badge-description">
+          Awarded to candidates who demonstrate foundational knowledge of HTML,
+          CSS, and JavaScript by completing a timed, proctored assessment.
+        </p>
+
+        <div class="badge-meta">
+          <span class="meta-item">Level: Beginner</span>
+          <span class="meta-item">Duration: 20 mins</span>
+          <span class="meta-item">Validity: 1 Year</span>
+        </div>
+
+        <button id="toggle-btn" onclick="toggleCriteria()">View Assessment Criteria</button>
+
+        <div id="criteria-panel">
+          <h2>Assessment Criteria</h2>
+          <ul>
+            <li>Structure a webpage using semantic HTML elements correctly.</li>
+            <li>Apply CSS selectors and basic properties to style content.</li>
+            <li>Use JavaScript to select DOM elements and respond to user events.</li>
+            <li>Produce clean, readable code that loads without errors in a browser.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,127 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222;
+  min-height: 100vh;
+}
+
+.site-header {
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: #aab4c8;
+}
+
+.page-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.badge-card {
+  background-color: #fff;
+  border: 1px solid #dde3ed;
+  border-radius: 10px;
+  padding: 32px;
+  max-width: 540px;
+  width: 100%;
+  text-align: center;
+}
+
+.badge-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.badge-title {
+  font-size: 1.5rem;
+  color: #1a1a2e;
+  margin-bottom: 10px;
+}
+
+.badge-description {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.badge-meta {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.meta-item {
+  background-color: #eef1f7;
+  color: #334;
+  font-size: 0.8rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  border: 1px solid #d0d7e5;
+}
+
+#toggle-btn {
+  background-color: #1a1a2e;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#toggle-btn:hover {
+  background-color: #2e2e50;
+}
+
+#criteria-panel {
+  display: none;
+  text-align: left;
+  background-color: #f9fafc;
+  border: 1px solid #dde3ed;
+  border-radius: 8px;
+  padding: 20px 24px;
+}
+
+#criteria-panel.open {
+  display: block;
+}
+
+#criteria-panel h2 {
+  font-size: 1rem;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+#criteria-panel ul {
+  padding-left: 18px;
+}
+
+#criteria-panel ul li {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.7;
+}
